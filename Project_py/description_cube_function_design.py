@@ -12,9 +12,9 @@ from PyQt6 import QtCore, QtGui, QtWidgets
 class Description_cube_function_design(object):
     def setupUi(self, Form):
         Form.setObjectName("Form")
-        Form.resize(515, 255)
+        Form.resize(575, 255)
         self.label = QtWidgets.QLabel(parent=Form)
-        self.label.setGeometry(QtCore.QRect(10, 5, 501, 41))
+        self.label.setGeometry(QtCore.QRect(10, 5, 601, 41))
         font = QtGui.QFont()
         font.setPointSize(13)
         self.label.setFont(font)

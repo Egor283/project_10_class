@@ -61,7 +61,7 @@ class Description_module_function(QWidget, Description_module_function_design):
         fig.set_size_inches(5, 4)
         ax.grid()
         x = np.linspace(-20, 20, 10000)
-        y = abs(k * x + b)
+        y = abs(k * x) + b
         plt.axhline(0, color='black', linewidth=0.5)
         plt.axvline(0, color='black', linewidth=0.5)
         plt.xlabel('Ось x', fontsize=14)

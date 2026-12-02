@@ -20,6 +20,10 @@ class Ui_MainWindow(object):
         self.label.setGeometry(QtCore.QRect(325, 5, 175, 50))
         self.label.setFont(font)
         self.label.setObjectName("label")
+        self.label_f = QtWidgets.QLabel(parent=MainWindow)
+        self.label_f.setGeometry(QtCore.QRect(300, 335, 300, 50))
+        self.label_f.setFont(font)
+        self.label_f.setObjectName("label_f")
         self.label_2 = QtWidgets.QLabel(parent=MainWindow)
         self.label_2.setGeometry(QtCore.QRect(20, 60, 221, 31))
         self.label_2.setFont(font_2)
@@ -96,6 +100,7 @@ class Ui_MainWindow(object):
         _translate = QtCore.QCoreApplication.translate
         MainWindow.setWindowTitle(_translate("MainWindow", "MainWindow"))
         self.label.setText(_translate("MainWindow", "Меню"))
+        self.label_f.setText(_translate("MainWindow", ""))
         self.label_2.setText(_translate("MainWindow", "Выберите тип функции"))
         self.label_d_1.setText(_translate("MainWindow", "Введите k:"))
         self.label_d_2.setText(_translate("MainWindow", "Введите b:"))

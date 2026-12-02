@@ -67,7 +67,7 @@ class Description_fraction_function(QWidget, Description_fraction_function_desig
         ax.set_xlim(-20, 20)
         fig.set_size_inches(5, 4)
         ax.grid()
-        y = k / x + b
+        y = (k / x) + b
         plt.axhline(0, color='black', linewidth=0.5)
         plt.axvline(0, color='black', linewidth=0.5)
         plt.axhline(b)
